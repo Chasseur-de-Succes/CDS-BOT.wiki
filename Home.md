@@ -5,7 +5,7 @@ TODO différentes page
 ***
 
 # Diagramme de classe
-![diagramme classe](https://cdn.discordapp.com/attachments/880140369197694986/881192266163707934/unknown.png)
+![diagramme classe](https://media.discordapp.net/attachments/880140369197694986/884510830878654484/unknown.png)
 
 | User           |                                                   | Group       |                                                                        |
 |----------------|---------------------------------------------------|-------------|------------------------------------------------------------------------|
@@ -16,3 +16,12 @@ TODO différentes page
 | **level**      | *Niveau de l'utilisateur*                         | **members** | *Tableau d'User contenant les membres du groupe, excepté le capitaine* |
 | **money**      | *Montant du porte-monnaie de l'utilisateur*       | **datecreated** | *Date de création du Groupe*                                                                       |
 | **banned**     | *Témoin si l'utilisateur est banni ou non*        |             |                                                                        |
+
+| Game                |                                      |
+|---------------------|--------------------------------------|
+| **_id**             | *Identifiant généré*                 |
+| **appid**           | *ID Steam du jeu*                    |
+| **name**            | *Nom du jeu*                         |
+| **isMulti**         | *true si multijoueurs en ligne*      |
+| **isCoop**          | *true si coopération local/en ligne* |
+| **hasAchievements** | *true si présence de succès*         |
