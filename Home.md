@@ -16,6 +16,8 @@ TODO différentes page
 | **level**      | *Niveau de l'utilisateur*                         | **members** | *Tableau d'User contenant les membres du groupe, excepté le capitaine* |
 | **money**      | *Montant du porte-monnaie de l'utilisateur*       | **datecreated** | *Date de création du Groupe*                                                                       |
 | **banned**     | *Témoin si l'utilisateur est banni ou non*        |             |                                                                        |
+| **blacklisted**     | *Témoin si l'utilisateur est blacklisté ou non*        |             |                                                                        |
+| **steamId**     | *Identifiant utilisateur Steam*        |             |                                                                        |
 
 | Game                |                                      |
 |---------------------|--------------------------------------|
