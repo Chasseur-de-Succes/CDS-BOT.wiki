@@ -4,8 +4,8 @@ TODO différentes page
 
 ***
 
-# Diagramme de classe
-![diagramme classe](https://cdn.discordapp.com/attachments/880140369197694986/887388742061543454/unknown.png)
+# Diagramme de classe (v4)
+![diagramme classe](https://cdn.discordapp.com/attachments/880140369197694986/895065501938630687/unknown.png)
 
 | User           |                                                   |
 |----------------|---------------------------------------------------|
@@ -22,14 +22,17 @@ TODO différentes page
 |      Group      |                                                                                              |
 |:---------------:|----------------------------------------------------------------------------------------------|
 | **_id**         | *Identifiant généré*                                                                         |
-| **name**        | *Nom du groupe, unique, entre 3 et 15 char*                                                  |
-| **nbMax**       | *Nombre maximum de joueurs dans le groupe [2-15]*                                            |
+| **desc**        | *Description du groupe*                                                                      |
+| **name**        | *Nom du Groupe*                                                                              |
+| **idMsg**       | *Id du msg Discord, permet de maj le msg + facilement*                                       |
+| **nbMax**       | *Nombre maximum de joueurs dans le groupe*                                                   |
 | **captain**     | *Id de l'User capitaine du groupe*                                                           |
 | **members**     | *Tableau d'User contenant les membres du groupe, excepté le Capitaine*                       |
 | **size**        | *Taille courante du tableau members (pour récupérer + facilement avec Mangoose, a revoir ?)* |
+| **game**        | *Jeu prévu à chasser*                                                                        |
+| **dateEvent**   | *Date prévue de l'event par le capitaine*                                                    |
 | **dateCreated** | *Date de création du Groupe*                                                                 |
 | **dateUpdated** | *Dernière date de maj du Groupe*                                                             |
-| **idMsg**       | *Identifiant du message Discord, permet de mettre à jour le message facilement*              |
 
 | Game                |                                      |
 |---------------------|--------------------------------------|
@@ -40,10 +43,16 @@ TODO différentes page
 | **isCoop**          | *true si coopération local/en ligne* |
 | **hasAchievements** | *true si présence de succès*         |
 
-|   Event   |                                        |
-|:---------:|----------------------------------------|
-| **_id**   | *Identifiant généré*                   |
-| **group** | *Id du Groupe lié à l'Event*           |
-| **titre** | *Titre de l'Event*                     |
-| **desc**  | *Description de l'Event*               |
-| **date**  | *Date où l'évènement doit se produire* |
+| Job         |                                                     |
+|-------------|-----------------------------------------------------|
+| **_id**     | *Id du job*                                         |
+| **when**    | *Date où le job va s'exécuter*                      |
+| **what**    | *Nom de la fonction que le job va appeler*          |
+| **args**    | *Arguments de la fonction a appeler*                |
+| **pending** | *Status du job, true = en attente, false = terminé* |
+
+| ConfigServer         |                                                 |
+|----------------------|-------------------------------------------------|
+| **_id**              | *Id du job*                                     |
+| **serverId**         | *Id du serveur Discord*                         |
+| **whitelistChannel** | *Tableau d'id des channels où le bot regardera* |
