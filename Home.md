@@ -51,8 +51,8 @@ TODO différentes page
 | **args**    | *Arguments de la fonction a appeler*                |
 | **pending** | *Status du job, true = en attente, false = terminé* |
 
-| ConfigServer         |                                                 |
+| guildConfig          |                                                 |
 |----------------------|-------------------------------------------------|
 | **_id**              | *Id du job*                                     |
-| **serverId**         | *Id du serveur Discord*                         |
+| **guildId**          | *Id du serveur Discord*                         |
 | **whitelistChannel** | *Tableau d'id des channels où le bot regardera* |
